@@ -1,70 +1,59 @@
-ï»¿# ê°Å¸Ââ  Mentes Brilhantes ê¢â¬â A FêÂ³rmula 1-20-79
+[![arckhe-mentesbrilhantes1 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# 🏆 Mentes Brilhantes — A Fórmula 1-20-79
 
-
-> O curso para quem quer vencer de verdade. Sem coachzinho. Sem pêÂ­lula mêÂ¡gica.
+> O curso para quem quer vencer de verdade. Sem coachzinho. Sem pílula mágica.
 
 **1% ideia. 20% produto. 79% venda.**
 
-A maior parte do esforêÂ§o para construir algo que dêÂ¡ certo estêÂ¡ em vender e persistir ê¢â¬â mas êÂ© a parte que ninguêÂ©m quer fazer. Este curso inverte essa balanêÂ§a.
+A maior parte do esforço para construir algo que dá certo está em vender e persistir — mas é a parte que ninguém quer fazer. Este curso inverte essa balança.
 
-## ê°Å¸ÅÂ Acesso
+## 🌐 Acesso
 
-VersêÂ£o hospedada (GitHub Pages): https://linnoff88-dev.github.io/arckhe-/
+Versão hospedada (GitHub Pages): https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/
 
-## ê°Å¸âÅ¡ Estrutura do Curso
+## 📚 Estrutura do Curso
 
 | Trilha | Tema | Status |
 |--------|------|--------|
-| **T1** Mentalidade do Vencedor | Quebrar mitos, aceitar a realidade | ê¢Åâ¦ 4 mêÂ³dulos |
-| **T2** A Ideia (1%) | Validar dor real e gente que paga | ê¢Åâ¦ 3 mêÂ³dulos |
-| **T3** O Produto (20%) | MVP brutal, vibe coding, regra dos 30 dias | ê¢Åâ¦ 4 mêÂ³dulos |
-| **T4** Marketing EstratêÂ©gico | DistribuiêÂ§êÂ£o via criadores, tracking | ê¢Åâ¦ 6 mêÂ³dulos |
-| **T5** Vendas e RetenêÂ§êÂ£o | Onboarding psicolêÂ³gico, hêÂ¡bito, retenêÂ§êÂ£o | ê¢Åâ¦ 4 mêÂ³dulos |
-| **T6** PerseveranêÂ§a e Escala | Plateau, cêÂ³pias, saêÂ­da e aquisiêÂ§êÂ£o | ê¢Åâ¦ 3 mêÂ³dulos |
+| **T1** Mentalidade do Vencedor | Quebrar mitos, aceitar a realidade | ✅ 4 módulos |
+| **T2** A Ideia (1%) | Validar dor real e gente que paga | ✅ 3 módulos |
+| **T3** O Produto (20%) | MVP brutal, vibe coding, regra dos 30 dias | ✅ 4 módulos |
+| **T4** Marketing Estratégico | Distribuição via criadores, tracking | ✅ 6 módulos |
+| **T5** Vendas e Retenção | Onboarding psicológico, hábito, retenção | ✅ 4 módulos |
+| **T6** Perseverança e Escala | Plateau, cópias, saída e aquisição | ✅ 3 módulos |
 
-**Total:** 6 trilhas, 24 mêÂ³dulos, 144+ têÂ³picos ê¢â¬â todos publicados.
+**Total:** 6 trilhas, 24 módulos, 144+ tópicos — todos publicados.
 
-## ê°Å¸Å½Â¯ Espinha dorsal do curso
+## 🎯 Espinha dorsal do curso
 
-Caso **Cal AI** atravessa todas as trilhas ê¢â¬â app de calorias por foto que vendeu por mais de US$ 100M em dezembro de 2025, construêÂ­do por um adolescente seguindo exatamente a fêÂ³rmula 1-20-79.
+Caso **Cal AI** atravessa todas as trilhas — app de calorias por foto que vendeu por mais de US$ 100M em dezembro de 2025, construído por um adolescente seguindo exatamente a fórmula 1-20-79.
 
-## ê°Å¸ââ Funil
+## 🔗 Funil
 
-Curso êÂ© gratuito e funciona como porta de entrada para a comunidade [ARCKHÉ.vip](https://ARCKHÉ.vip), onde mentores e alunos se reêÂºnem para executar o que aprendem.
+Curso é gratuito e funciona como porta de entrada para a comunidade [arckhe.vip](https://arckhe.vip), onde mentores e alunos se reúnem para executar o que aprendem.
 
-## ê°Å¸âºÂ ê¯Â¸Â Stack
+## 🛠️ Stack
 
-- HTML estêÂ¡tico puro
+- HTML estático puro
 - Tailwind CSS via CDN
 - Google Fonts (Inter)
-- IlustraêÂ§êÂµes SVG inline (zero imagens raster)
+- Ilustrações SVG inline (zero imagens raster)
 - Dark/Light mode com toggle
 - Hospedagem GitHub Pages (free)
 
-## ê°Å¸âÂ Design System
+## 📐 Design System
 
-PadrêÂ£o **ARCKHÉ AI**: dark-first, cantos arredondados, ilustraêÂ§êÂµes vetoriais inline, paleta calibrada por trilha. Manual completo em `references/MASTER_COMPLETO.md` (skill `formato-curso`).
+Padrão **ARCKHÉ AI**: dark-first, cantos arredondados, ilustrações vetoriais inline, paleta calibrada por trilha. Manual completo em `references/MASTER_COMPLETO.md` (skill `formato-curso`).
 
 ---
 
-**Feito por** [ARCKHÉ AI](https://ARCKHÉ AI) ê¢â¬Â¢ **Comunidade** [ARCKHÉ.vip](https://ARCKHÉ.vip)
+**Feito por** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1) • **Comunidade** [arckhe.vip](https://arckhe.vip)
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/85-mentes-brilhantes-a-formula-1-20-79/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/cursos/85-mentes-brilhantes-a-formula-1-20-79/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/cursos/)
+<!-- /arckhe-backlink:v1 -->
