@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Ââ  Mentes Brilhantes ê¢â¬â A FêÂ³rmula 1-20-79
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -65,6 +65,6 @@ PadrêÂ£o **ARCKHÉ AI**: dark-first, cantos arredondados, ilustraêÂ§ê
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
