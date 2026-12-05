@@ -53,7 +53,7 @@ Padrão **ARCKHÉ AI**: dark-first, cantos arredondados, ilustrações vetoriais
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/cursos/85-mentes-brilhantes-a-formula-1-20-79/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/)
 <!-- /arckhe-backlink:v1 -->
