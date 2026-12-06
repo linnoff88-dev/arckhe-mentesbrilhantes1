@@ -48,7 +48,7 @@ Padrão **ARCKHÉ AI**: dark-first, cantos arredondados, ilustrações vetoriais
 
 ---
 
-**Feito por** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1) • **Comunidade** [arckhe.vip](https://arckhe.vip)
+**Feito por** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mentesbrilhantes1/) • **Comunidade** [arckhe.vip](https://arckhe.vip)
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
